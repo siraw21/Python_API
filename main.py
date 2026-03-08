@@ -5,6 +5,12 @@ from flask_sqlalchemy import SQLAlchemy
 app = Flask(__name__)
 
 
+#Create Database
+
+#Create Routes
+@app.route("/")
+def home():
+    return "Hello"
 
 
 
